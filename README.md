@@ -20,4 +20,4 @@ ausentismo y rotación de personal.
 - Antigüedad promedio por área
 
 ## Autor
-Martin Lauro — LinkedIn https://www.linkedin.com/in/martin-lauro/
+Martin Lauro — [LinkedIn](https://www.linkedin.com/in/martin-lauro/)
